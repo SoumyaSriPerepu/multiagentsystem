@@ -1,0 +1,4 @@
+Seed 0: 10 cases x 4 systems
+  [17:45:55] 5 runs done (mas, seed 0, clean) - 3.5 min elapsed
+  [17:49:02] 10 runs done (mas, seed 0, clean) - 6.6 min elapsed
+  [17:52:47] 15 runs done (mas, seed 0, canary) - 10.4 min elapsed

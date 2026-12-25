@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+pyyaml>=6.0
+requests>=2.31
+pytest>=8.0
+# optional
+# google-genai>=1.0      # vertex backend
+# vllm                   # local open-weight serving (on the GPU host)
+matplotlib>=3.7
